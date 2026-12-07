@@ -1,4 +1,4 @@
-# Use a slim version for faster ECS startup
+## Use a slim version for faster ECS startup
 FROM python:3.11-slim
 
 # Prevent Python from buffering stdout/stderr (Crucial for CloudWatch)
